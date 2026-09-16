@@ -1,77 +1,77 @@
 [[blockSQP2]]
 arch = "aarch64"
-git-tree-sha1 = "474f8fa3ce13cecbb5042b9813ebb144886f92db"
+git-tree-sha1 = "b214ff285a745097ac577f4261afdeea0ab0df01"
 os = "macos"
 
     [[blockSQP2.download]]
-    sha256 = "1c50852e300eb26821632941bb3ab6018206e1b386462e36574166fb6d4721e0"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "09f6562fa913017892b13b6b78526a5d80a7f60299cff20c2e90e2f68cc51bb9"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.aarch64-apple-darwin.tar.gz"
 [[blockSQP2]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8f22423fbeb8a7da130d24dce0f1357f4f66e345"
+git-tree-sha1 = "07341454ce6857f5b25ccb1ae74ee03c8c488288"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "2b7c0afd7ac0ca5909d1d2f77613c679b1c24bd4fabf5bd7df846ab7213b8ba4"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "cb55542048a9e9f9431732ecbb4f801dd1966fe855a4a682e09b76d206f3801d"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.aarch64-linux-gnu-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "86d974db0ecca691af331b10a0270fcd7dc3df64"
+git-tree-sha1 = "904c5809ed2c932de24ab830e43140a7af7625ce"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "d8d2fb7f8b5dc02fef423b133ab5d1e1d135624bec07ace21f1803e9fe5d5bf7"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "069543d924e5c6d681e27483858ebd6e89ce0d65e603879eeec9e790b8af939f"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "97b407b2547e81cade53b432c3c465e065cfd37c"
+git-tree-sha1 = "6528cf97e54f57d4910b35df36d75c8587c980ad"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "fe589480ae9e77141f900290abcc45ba56e01c580284e8dde36a6d02e0c4fe59"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "f26a3eb073f613bc2ac3502f6dcd86fd7f1c7e3e342af009281f4519da3d82d2"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4585342ffd8e7a452110d476558f0f2a36c2542b"
+git-tree-sha1 = "63eba617dc486458d67bf566ddaeb50c5451be6a"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "c5f327b886bfdf18001e1a04c7a476a7b03424925d2b59094be42f4301df1792"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "3cd77993d08432f8d86437bcaa1dea69dcf2cbaf471cb0de7101fc6c5a296d5e"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "x86_64"
-git-tree-sha1 = "0b95be279d1e2340aaee5cb215635c860b100491"
+git-tree-sha1 = "a939350cdddd529f56d4824f0d259410cbd21d3b"
 os = "macos"
 
     [[blockSQP2.download]]
-    sha256 = "6ef3e61b84059e775fe1b6076ac37ef8f32043beed225bae681c0c05eb114f9c"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "313492e91523d384cf514ef53793c43ce46f570db3799125a9c28b2125f4bfc0"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.x86_64-apple-darwin.tar.gz"
 [[blockSQP2]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5a565474005d309b9e78a88b837a8d1d39e5f859"
+git-tree-sha1 = "805369bccbbe056897e6afb135e8d1aa298653dd"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "25d9533c9b6b9eee19e370c712a9f1d6ab279dec27b4773bbf32dd705433f8e7"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "44005d79166568a99afe317b20b3435dcd1f7ce7380412940260563e678e5740"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.x86_64-linux-gnu-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "dedecac617a44d6b6c925048edb779083e61593f"
+git-tree-sha1 = "0f0898ca8767ad7c3ef3383e91492494a9ad0191"
 os = "windows"
 
     [[blockSQP2.download]]
-    sha256 = "774aace9778a8ff7935660c8a01c516443e84c59c7d185ab327170e4686cbff2"
-    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.0+0/blockSQP2.v0.2.0.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "2766d23527364865e5d18ef211101a4ce225281bae5f466f12d303fad44adc23"
+    url = "https://github.com/JuliaBinaryWrappers/blockSQP2_jll.jl/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.x86_64-w64-mingw32-cxx11.tar.gz"
